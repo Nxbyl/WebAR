@@ -1,4 +1,4 @@
-# 🛕 Canddu — Belajar Candi lewat AR
+# Canddu — Belajar Candi lewat AR
 
 Web edukasi untuk mengenal candi Nusantara dalam bentuk 3D dan Augmented Reality, langsung dari browser tanpa instal aplikasi.
 
