@@ -1,0 +1,109 @@
+{
+  "candi": [
+    {
+      "id": "borobudur",
+      "nama": "Candi Borobudur",
+      "lokasi": "Borobudur, Kabupaten Magelang, Jawa Tengah",
+      "tahun": "Sekitar abad ke-8 hingga ke-9 Masehi (masa Dinasti Syailendra)",
+      "ringkas": "Borobudur adalah candi Buddha Mahayana terbesar di dunia. Strukturnya terdiri atas sembilan tingkat: enam berbentuk persegi dan tiga berbentuk lingkaran, dengan stupa induk di puncak. Candi ini memiliki 2.672 panel relief dan 504 arca Buddha. Bentuknya menggambarkan perjalanan batin manusia dari alam nafsu (Kamadhatu), alam rupa (Rupadhatu), hingga alam tanpa rupa (Arupadhatu). Borobudur ditetapkan sebagai Situs Warisan Dunia UNESCO pada 1991.",
+      "verified": true,
+      "marker": {
+        "file": "borobudur.png",
+        "lebarFisikMeter": 0.15
+      },
+      "model": {
+        "file": "borobudur.glb",
+        "nama": "Candi Borobudur",
+        "pembuat": "PixForge (dibuat dengan AI)",
+        "lisensi": "CC Attribution (CCA), dimodifikasi (disederhanakan)",
+        "url": "https://sketchfab.com/3d-models/candi-borobudur-d42b4ad2e4fd443e838df1d8df1830d0"
+      },
+      "hotspots": [
+        {
+          "id": "puncak",
+          "judul": "Bagian Puncak",
+          "isi": "Stupa induk di tingkat tertinggi, melambangkan pencerahan sempurna (nirwana).",
+          "pos": [0.0, 0.92, 0.0]
+        },
+        {
+          "id": "stupa_berlubang",
+          "judul": "Stupa Berlubang",
+          "isi": "Tiga teras melingkar memuat 72 stupa berlubang. Di dalam tiap stupa terdapat satu arca Buddha.",
+          "pos": [0.22, 0.62, 0.22]
+        },
+        {
+          "id": "lorong_relief",
+          "judul": "Lorong & Relief",
+          "isi": "Dinding lorong tingkat persegi dipenuhi relief yang menceritakan ajaran dan kehidupan Buddha. Relief dibaca searah jarum jam (pradaksina).",
+          "pos": [0.0, 0.25, 0.35]
+        }
+      ]
+    },
+    {
+      "id": "siwa_prambanan",
+      "nama": "Candi Siwa (Prambanan)",
+      "lokasi": "Kompleks Candi Prambanan, Sleman (DI Yogyakarta) dan Klaten (Jawa Tengah)",
+      "tahun": "Sekitar abad ke-9 Masehi (± 850 M)",
+      "ringkas": "Candi Siwa adalah candi Hindu terbesar dan tertinggi di Prambanan, dengan tinggi sekitar 47 meter. Candi ini dipersembahkan untuk Dewa Siwa sebagai Sang Perusak dan Pembaharu dalam Trimurti. Di dalamnya terdapat empat ruangan: arca Siwa Mahadewa, Durga, Agastya, dan Ganesha. Dinding galerinya memuat relief kisah Ramayana. Prambanan ditetapkan sebagai Situs Warisan Dunia UNESCO pada 1991.",
+      "verified": true,
+      "marker": {
+        "file": "siwa_prambanan.png",
+        "lebarFisikMeter": 0.15
+      },
+      "model": {
+        "file": "siwa_prambanan.glb",
+        "nama": "Candi Siwa Prambanan",
+        "pembuat": "PixForge (dibuat dengan AI)",
+        "lisensi": "CC Attribution (CCA), dimodifikasi (disederhanakan)",
+        "url": "https://sketchfab.com/3d-models/candi-siwa-prambanan-d7d633ba14be4ba7aeef1500f32e13f0"
+      },
+      "hotspots": [
+        {
+          "id": "puncak",
+          "judul": "Puncak Atap",
+          "isi": "Puncak menara berbentuk ratna (permata) yang meruncing, melambangkan puncak Mahameru.",
+          "pos": [0.0, 0.92, 0.0]
+        },
+        {
+          "id": "atap_bertingkat",
+          "judul": "Atap Bertingkat",
+          "isi": "Atap bersusun dengan ornamen ratna dan stupa kecil. Susunan ke atas melambangkan tingkatan alam semesta.",
+          "pos": [0.0, 0.58, 0.24]
+        },
+        {
+          "id": "selasar_langkan",
+          "judul": "Selasar & Pagar Langkan",
+          "isi": "Teras mengelilingi tubuh candi dengan pagar berhias ratna. Pengunjung berjalan di sini untuk melihat relief Ramayana.",
+          "pos": [0.25, 0.22, 0.25]
+        }
+      ]
+    },
+    {
+      "id": "apit",
+      "nama": "Candi Apit",
+      "lokasi": "Kompleks Candi Prambanan, perbatasan Sleman (DI Yogyakarta) dan Klaten (Jawa Tengah)",
+      "tahun": "Abad ke-9 Masehi",
+      "ringkas": "Candi Apit adalah dua candi pendamping kecil di Kompleks Prambanan. Letaknya mengapit lorong antara deretan candi Siwa, Brahma, dan Wisnu di sisi utara dan selatan. Nama \"apit\" berarti \"diapit\" atau \"mengapit\". Bentuknya ramping dengan atap bertingkat, tingginya sekitar 16 meter.",
+      "verified": true,
+      "marker": {
+        "file": "apit.png",
+        "lebarFisikMeter": 0.15
+      },
+      "model": {
+        "file": "apit.glb",
+        "nama": "Candi Apit",
+        "pembuat": "dekahobby",
+        "lisensi": "CC Attribution (CCA), dimodifikasi (disederhanakan)",
+        "url": "https://sketchfab.com/3d-models/candi-apit-be4a9fe23f5a483e8e79093565ea4155"
+      },
+      "hotspots": [
+        {
+          "id": "tubuh",
+          "judul": "Tubuh Candi",
+          "isi": "Badan candi, tempat ruang kecil (bilik) berada. Bagian ini dulunya berfungsi sebagai ruang suci.",
+          "pos": [0.0, 0.36, 0.24]
+        }
+      ]
+    }
+  ]
+}
